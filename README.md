@@ -1,8 +1,7 @@
 <a href="https://beydo7.github.io/rotium-releases/release/"><img src="media/v4/hero.jpg" alt="ROTIUM – Halte zwanzig Wellen durch. Dann kommt der Helikopter." width="100%"></a>
 
 <p align="center">
-  <a href="https://beydo7.github.io/rotium-releases/release/"><img src="media/readme/btn-win.png" alt="Für Windows laden" height="58"></a>&nbsp;&nbsp;
-  <a href="https://beydo7.github.io/rotium-releases/play/"><img src="media/readme/btn-play.png" alt="Im Browser spielen" height="58"></a>
+  <a href="https://beydo7.github.io/rotium-releases/release/"><img src="media/readme/btn-win.png" alt="Für Windows laden" height="58"></a>
 </p>
 
 <p align="center">
@@ -46,7 +45,7 @@
 - **7 maps** plus a final level with three endings, daily orders, threat levels and a camp to upgrade
 - Online **co-op** for two via Steam (Windows), controller support, 8 languages
 
-[Download for Windows](https://beydo7.github.io/rotium-releases/release/) · [Play in your browser](https://beydo7.github.io/rotium-releases/play/) · Language: **Options → Display → „Sprache · Language“**
+[Download for Windows](https://beydo7.github.io/rotium-releases/release/) · Coming to Steam · Language: **Options → Display → „Sprache · Language“**
 </details>
 
 <p align="center"><img src="media/v4/divider.svg" width="100%" alt=""></p>
@@ -230,7 +229,7 @@ Jede Karte hat ihren eigenen Grundriss, ihr eigenes Wetter, ihren eigenen Zombie
 <img src="media/v4/h-neu.svg" width="100%" alt="Akte 05 – Neue Engine">
 
 <p align="center">
-  <img src="media/v4/vorher-nachher.jpg" width="100%" alt="Vorher: die alte Browser-Version · Nachher: die neue Godot-Version">
+  <img src="media/v4/vorher-nachher.jpg" width="100%" alt="Vorher: die alte Version · Nachher: die neue Godot-Version">
   <br><sub><b>Links</b> die alte Version, <b>rechts</b> dieselbe Stelle heute.</sub>
 </p>
 
@@ -258,17 +257,17 @@ Mit **v3.0** ist ROTIUM komplett auf die **Godot-Engine** umgezogen – jede Fig
 </td>
 <td align="center" width="33%">
 
-### 🌐 Browser
-Ohne Download, sofort los.<br><br>
-<a href="https://beydo7.github.io/rotium-releases/play/"><img src="media/readme/btn-play.png" alt="Im Browser spielen" height="48"></a>
-<br><sub>Am besten in Chrome oder Edge</sub>
+### 🎮 Steam
+Kommt bald.<br><br>
+<b>Bald auf der Wunschliste</b>
+<br><sub>Bis dahin: Windows-Version oben</sub>
 </td>
 <td align="center" width="33%">
 
-### 🧪 Playtest
-Das nächste Update vorab.<br><br>
-<a href="https://beydo7.github.io/rotium-releases/test/"><b>Testversion öffnen →</b></a>
-<br><br><sub>Kann Fehler enthalten – genau dafür ist sie da</sub>
+### 💬 Discord
+Mitspieler, Neuigkeiten, Hilfe.<br><br>
+<a href="https://discord.gg/6yuVzSg8vg"><b>Server beitreten →</b></a>
+<br><br><sub>Fehler und Ideen gern dort melden</sub>
 </td>
 </tr>
 </table>
@@ -310,7 +309,7 @@ Das nächste Update vorab.<br><br>
 <summary><b>Was kostet das Spiel?</b></summary>
 <br>
 
-Nichts. ROTIUM ist während der Entwicklung kostenlos – als Windows-Version und im Browser. Keine Anmeldung, keine Werbung, keine Haken.
+Nichts. ROTIUM ist während der Entwicklung kostenlos – als Windows-Version. Keine Anmeldung, keine Werbung, keine Haken.
 </details>
 
 <details>
